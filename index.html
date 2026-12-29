@@ -5174,8 +5174,9 @@ const LAYOUT = {"version":"v4","stage":{"xmin":-10.0,"xmax":10.0,"ymin":-3.1,"ym
   }
 
   function defaultPreset() {
-    var aspect = window.innerWidth / Math.max(1, window.innerHeight);
-    return aspect < 0.85 ? 'center' : 'overview';
+    // Always open on the whole stage, exactly as a 3D layout review should.  Phone users
+    // can pinch/zoom in for the erhu rows, individual instruments or the seating details.
+    return 'overview';
   }
 
   function init() {
